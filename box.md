@@ -3,7 +3,7 @@
 ### これは何？
 
 GUIウィンドウのような画面を表示します。
-![Exp.](https://files.slack.com/files-pri/TCD6LT59B-FUU5TDKJQ/screen_shot_2020-03-04_at_10.17.48.png)
+![Exp.](https://github.com/kumitatepazuru/cuitools/blob/master/Screen%20Shot%202020-03-04%20at%2010.17.48.png)
 
 ### 引数の解説
 
