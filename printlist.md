@@ -1,4 +1,4 @@
-## printtext(title,listdata=None)
+## printlist(title,listdata=None)
 
 ### これは何？
 
